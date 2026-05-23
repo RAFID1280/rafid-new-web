@@ -1,0 +1,60 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: black;
+}
+.net{
+    text-align: left;
+    padding: 60px 20px;
+    color: black;
+    background-image: url(../../Downloads/boliviainteligente-sdUE4ThOiuc-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 1000px;
+}
+.phone{
+    width: 400px;
+    margin: 40px;
+    height: 100px;
+    color: white;
+}
+.card{
+    width:300px;
+    margin: 50px;
+    background-color: black;
+    color: white;
+    
+}
+.abc{
+    display: flex;
+    color: white;
+    margin: 20px;
+
+}
+h2{
+    color: white;
+}
+.pass{
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+input{
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+}
+footer{
+    text-align: center;
+    color: white;
+    background-color: rgb(0, 0, 0);
+}
+h5{
+    color: red;
+}
+hr{
+    color: white;
+    background-color: white;
+}
+
